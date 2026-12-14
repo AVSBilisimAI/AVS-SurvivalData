@@ -63,7 +63,7 @@ SurvivalDataBank/
 
 #### 2. Depoyu Klonlama ve Bağımlılıkları Yükleme
 ```bash
-git clone [https://github.com/askinozpolatAI/SurvivalDataBank.git](https://github.com/askinozpolatAI/SurvivalDataBank.git)
+git clone [https://github.com/AVSBilisimAI/SurvivalDataBank.git](https://github.com/AVSBilisimAI/SurvivalDataBank.git)
 cd SurvivalDataBank
 npm install
 ```
@@ -166,7 +166,7 @@ Running `build_db.js` initializes `data/database.sqlite` with the `encyclopedia`
 
 #### 2. Clone Repository & Install Dependencies
 ```bash
-git clone [https://github.com/askinozpolatAI/SurvivalDataBank.git](https://github.com/askinozpolatAI/SurvivalDataBank.git)
+git clone [https://github.com/AVSBilisimAI/SurvivalDataBank.git](https://github.com/AVSBilisimAI/SurvivalDataBank.git)
 cd SurvivalDataBank
 npm install
 ```
